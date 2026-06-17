@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Screen Toggle</string>
+    <string name="tile_label">Screen On</string>
+    <string name="tile_desc_on">Screen timeout disabled — tap to restore</string>
+    <string name="tile_desc_off">Screen timeout active — tap to keep screen on</string>
+    <string name="permission_prompt">This app needs permission to modify system settings (screen timeout).\n\nPlease enable \"Allow modifying system settings\" on the next screen.\n\nAfter granting permission, pull down your notification shade, tap the pencil/edit icon, and drag the \"Screen On\" tile into your Quick Settings.</string>
+    <string name="setup_complete">✓ Permission granted!\n\nPull down your notification shade, tap the pencil/edit icon, and drag the \"Screen On\" tile into your Quick Settings panel.\n\nYou can now close this app.</string>
+    <string name="permission_granted">Permission granted!</string>
+</resources>
